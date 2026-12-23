@@ -6,7 +6,6 @@ AVSA Stock is a stock dashboard and data-engineering project. It combines a Reac
 
 The dashboard displays stock prices, recent price history, headlines, trending symbols, and analytics. The project demonstrates how an application can serve current data quickly while using separate services for historical storage, stream processing, and scheduled reports. It does not place trades.
 
-**Current status:** the local demo, automated application tests, and frontend build have passed verification. **The published Netlify frontend was built without `REACT_APP_API_URL`, so it points visitors' browsers at `localhost:4000` and shows no data until a backend is deployed and the site is rebuilt.** See [Deployment structure](#deployment-structure). The Alpaca adapter needs account credentials for a live connection test. The complete Docker pipeline has configuration and syntax checks, but has not been run end to end in this workspace. See [verification details](docs/REVIEW.md).
 
 ## Contents
 
